@@ -60,3 +60,7 @@ Le proxy `functions/mcp.js` est désormais limité à un **message JSON-RPC 2.0 
 **Compatibilité :** ce relais accepte JSON-RPC sur POST avec réponse JSON et ne fournit pas encore de session HTTP MCP complète ni de transport SSE. Certains clients MCP récents peuvent attendre d'autres fonctionnalités du protocole ; les implémenter nécessitera de coordonner le client et WarLike Server. Les commandes Engine restent soumises à son consentement, à ses validations et à son contrôle d'accès.
 
 **Hors portée :** les cinq fournisseurs du Control Center ne sont pas branchés automatiquement par cette modification. Les adaptateurs OpenAI, Anthropic, Cloudflare, Meshy et GitHub doivent passer par des endpoints autorisés de WarLike Server. Ne jamais transformer le proxy MCP en proxy HTTP ouvert.
+
+## Sécurité de la page — version 0.1.1
+
+La page de diagnostic est servie avec une politique de sécurité (`_headers`) : seul le code de ce dépôt s'exécute et la page ne parle qu'au relais `/mcp` de ce site. Son script vit dans `page.js`. `npm test` vérifie cette politique. Les règles du dépôt sont dans `AGENTS.md`.

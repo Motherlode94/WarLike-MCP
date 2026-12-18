@@ -1,0 +1,6 @@
+# WarLike MCP : la page ne charge que le code de ce dépôt et ne parle qu'au relais /mcp de ce site.
+# 'unsafe-inline' ne concerne que les styles. Les réponses de /mcp (Pages Function) ont leurs propres en-têtes.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
