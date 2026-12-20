@@ -40,6 +40,10 @@ Ouvrir `https://warlike-mcp.pages.dev/` et utiliser « Vérifier les outils ». 
 
 Les commandes mutantes sont interdites en Play et dans les sessions lecture seule ; les paramètres sont validés des deux côtés. Aucun accès au shell, disque local, DOM arbitraire, navigation vers d'autres sites ou évaluation de scripts.
 
+## Control Center
+
+Aucun accès MCP général ni secret MCP pour le Control Center : voir [docs/control-center-boundary.md](docs/control-center-boundary.md).
+
 ## Limites
 
 - **Non déployé/non validé** tant que la CI et les trois PR n'ont pas été intégrées. Avoir le site Pages existant ne signifie pas que l'endpoint MCP est opérationnel.

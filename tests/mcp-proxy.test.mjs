@@ -73,3 +73,9 @@ test('GET is informational and OPTIONS forbids broad CORS',async()=>{
   assert.equal(options.status,405);
   assert.equal(options.headers.get('Access-Control-Allow-Origin'),null);
 });
+
+test('CC.01 boundary: no browser origin, Control Center included, gets CORS access to the relay', async () => {
+  const res = await onRequestOptions({ request: new Request('https://warlike-mcp.pages.dev/mcp', { method: 'OPTIONS', headers: { Origin: 'https://warlike-control-center.pages.dev', 'Access-Control-Request-Method': 'POST' } }) });
+  assert.equal(res.status, 405);
+  assert.equal(res.headers.get('Access-Control-Allow-Origin'), null);
+});
